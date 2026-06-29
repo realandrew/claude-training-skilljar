@@ -1,0 +1,10 @@
+# Environment files
+.env
+.env.*
+*.env
+
+# ...but keep the example template
+!.env.example
+
+# OS files
+*.DS_Store

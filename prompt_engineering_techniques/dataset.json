@@ -1,0 +1,51 @@
+[
+  {
+    "prompt_inputs": {
+      "content": "This study examines the intersection of cognitive neuroscience and Renaissance art history through quantitative analysis of brushstroke patterns in Caravaggio's paintings. Using machine learning algorithms trained on digital imaging data, we identified correlations between compositional techniques and neural activation patterns observed in fMRI studies of aesthetic perception. The research integrates pigment chemistry analysis with phenomenological approaches to understanding artistic intention, while also addressing the historiographical debates surrounding attribution and provenance. Our findings suggest that baroque chiaroscuro effects activate specific regions in the visual cortex associated with emotional processing, bridging the traditional divide between scientific methodology and humanistic interpretation."
+    },
+    "solution_criteria": [
+      "Extracts topics spanning both STEM domains (neuroscience, machine learning, chemistry, fMRI) and humanities domains (art history, Renaissance studies, phenomenology, historiography)",
+      "Returns output as a JSON array of strings with no additional formatting or explanation",
+      "Captures all major topics mentioned without omitting interdisciplinary concepts"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with interdisciplinary content mixing humanities and STEM topics to verify accurate topic extraction across multiple domains"
+  },
+  {
+    "prompt_inputs": {
+      "content": "Recent advances in machine learning have revolutionized natural language processing, particularly through the development of transformer-based neural networks. These architectures leverage attention mechanisms to process sequential data, enabling breakthrough applications in machine translation, sentiment analysis, and question-answering systems. While transformer models excel at capturing long-range dependencies in text through self-attention layers, they also introduce computational challenges including quadratic memory complexity and training inefficiency. Furthermore, the semantic understanding achieved by these models raises important considerations about bias in training data, fairness in downstream applications, and the interpretability of learned representations, which are critical concerns for deploying NLP systems in high-stakes domains such as healthcare and criminal justice."
+    },
+    "solution_criteria": [
+      "Distinguishes between core technical topics (machine learning, transformer architecture, attention mechanisms) and distinct application domains (machine translation, sentiment analysis, question-answering)",
+      "Separates related but distinct challenge areas (computational complexity, bias/fairness, interpretability) rather than collapsing them into a single 'challenges' topic",
+      "Avoids redundant topics by not listing both 'neural networks' and 'transformer-based neural networks' as separate entries"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a passage containing overlapping or nested concepts to evaluate whether the prompt correctly identifies distinct topics versus related subtopics"
+  },
+  {
+    "prompt_inputs": {
+      "content": "The pharmacokinetic properties of novel heterocyclic compounds were investigated through in vitro metabolic stability assays employing human hepatic microsomes and recombinant cytochrome P450 enzymes (CYP3A4, CYP2D6, CYP2C9). Liquid chromatography-tandem mass spectrometry (LC-MS/MS) analysis revealed substrate-dependent inhibition patterns with IC50 values ranging from 2.3 to 18.7 \u03bcM. Structure-activity relationship (SAR) studies demonstrated that N-methylation at the pyridine ring position enhanced metabolic stability by 67%, while para-substitution with electron-withdrawing groups (fluorine, chlorine) reduced glucuronidation clearance rates. Molecular docking simulations using AMBER force field calculations predicted binding affinities (\u0394G = -8.2 to -9.1 kcal/mol) consistent with experimental Km values. These findings suggest potential applications in oncology and neurodegenerative disease therapeutics, warranting further in vivo pharmacodynamic evaluation."
+    },
+    "solution_criteria": [
+      "Extracts high-level research topics (e.g., pharmacokinetics, drug metabolism, structure-activity relationships) rather than being distracted by specific technical values, assay names, or chemical parameters",
+      "Avoids including isolated technical details like IC50 ranges, specific enzyme names, or molecular docking software names as standalone topics",
+      "Returns results as a JSON array of strings"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with dense academic jargon and domain-specific terminology to assess whether the prompt extracts high-level topics or gets distracted by technical minutiae"
+  },
+  {
+    "prompt_inputs": {
+      "content": "This study employed a mixed-methods approach combining quantitative surveys with qualitative interviews to investigate the relationship between organizational culture and employee retention. We administered a validated 45-item questionnaire to 312 participants across five industries, followed by thematic analysis of 48 in-depth interviews. Our regression analysis revealed that psychological safety and career development opportunities were significant predictors of retention (p < 0.05), accounting for 42% of variance. Qualitative findings identified trust, transparent communication, and mentorship as emergent themes that reinforced quantitative results. The methodology triangulated data sources to enhance validity, while results suggest that cultural dimensions directly influence workforce stability more than compensation alone."
+    },
+    "solution_criteria": [
+      "Extracts subject matter topics (e.g., organizational culture, employee retention, psychological safety, career development, mentorship) as distinct entries",
+      "Extracts methodological/analytical approaches (e.g., mixed-methods, surveys, qualitative interviews, regression analysis, thematic analysis) as distinct entries",
+      "Distinguishes between substantive research findings and procedural techniques used to obtain them",
+      "Returns output as a JSON array of strings"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a passage discussing methodology and results to determine if the prompt captures both the subject matter topics and procedural/analytical approaches as separate entities"
+  }
+]

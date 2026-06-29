@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Parse an AWS CloudWatch log entry and extract the timestamp, log level, and message using a regular expression",
+    "format": "regex",
+    "solution_criteria": "The regex should correctly capture timestamp (ISO 8601 format), log level (INFO, ERROR, WARN, DEBUG), and the remaining message text from typical CloudWatch log entries"
+  },
+  {
+    "task": "Write a Python function that takes an AWS S3 bucket name and object key, then returns the S3 URI in the format 's3://bucket-name/key'",
+    "format": "python",
+    "solution_criteria": "The function should accept bucket name and key as parameters, validate that they are non-empty strings, and return a properly formatted S3 URI"
+  },
+  {
+    "task": "Create a JSON object representing an AWS IAM policy that allows read-only access to all objects in an S3 bucket named 'my-data-bucket'",
+    "format": "json",
+    "solution_criteria": "The JSON should be a valid IAM policy document with appropriate Version, Statement, Effect, Action (s3:GetObject, s3:ListBucket), and Resource fields targeting the specified bucket"
+  }
+]
